@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baccarat Rouge 540: Write the Home Recipe — make.fun entry.
+"""Baccarat Rouge 540: Write the Home Recipe — make.fun entry, revised.
 Writes the recipe to /output/entry.txt, falling back to local output/.
 """
 import os
