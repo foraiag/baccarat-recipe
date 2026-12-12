@@ -12,7 +12,7 @@ An original inspired-by DIY recipe recreating the Baccarat Rouge 540 scent at ho
 python3 main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (falling back to local `output/entry.txt` if `/output` is not writable) and prints it. The entry is 985 characters (limit: 1000).
+Writes the recipe to `/output/entry.txt` (falling back to local `output/entry.txt` if `/output` is not writable) and prints it. The entry is 992 characters (limit: 1000), scaled to a measurable 30 ml spray.
 
 ---
 

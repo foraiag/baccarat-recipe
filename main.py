@@ -4,15 +4,15 @@ Writes the recipe to /output/entry.txt, falling back to local output/.
 """
 import os
 
-ENTRY = """Rouge at Home — inspired-by, not the commercial formula — 10 ml spray.
+ENTRY = """Rouge at Home — inspired-by, not the commercial formula — 30 ml spray.
 
-Buy from a perfumery supplier: ambroxan, amberwood accord, Iso E Super, ethyl maltol (sugar-cane sweetness), saffron accord, jasmine absolute, hedione, fir balsam, Atlas cedar, oakmoss accord, perfumer's alcohol (96%).
+From a perfumery supplier: ambroxan, amberwood accord, Iso E Super, ethyl maltol, hedione, saffron accord, jasmine absolute, fir balsam, Atlas cedar, oakmoss accord, perfumer's alcohol (96%).
 
-Concentrate, 2.0 ml — in a glass vial mix base first, then heart, then top: ambroxan 10% 0.70 ml, amberwood accord 0.50, ethyl maltol 10% 0.35, Iso E Super 0.15, hedione 0.10, jasmine 10% 0.07, saffron accord 10% 0.06, fir balsam 10% 0.03, cedar 0.02, oakmoss accord 10% 0.02. Swirl till clear: saffron-jasmine sparkle over warm amber, never shouting.
+Concentrate 6.0 ml, base first, then heart, then top: ambroxan 10% 2.10 ml, amberwood accord 1.50, ethyl maltol 10% 1.05, Iso E Super 0.45, hedione 0.30, jasmine 10% 0.21, saffron accord 10% 0.18, fir balsam 10% 0.09, Atlas cedar 0.06, oakmoss accord 10% 0.06. Swirl until clear: saffron-jasmine sparkle over warm, sweet amberwood.
 
-Dilute with 8.0 ml alcohol (20% strength), cap, shake 30 seconds. Macerate 14 days dark, shaking daily week one; it rounds as woods settle. Too sweet? Cut ethyl maltol 0.05 ml next batch; too faint, add ambroxan 0.05.
+Add 24.0 ml alcohol (20%), cap, shake 30 seconds. Macerate 14 days cool/dark, shaking daily in week one. Strip-test at day 7 and 14; settled when saffron softens and amber lasts past an hour. Too sweet next batch: ethyl maltol 0.90 ml; too faint: ambroxan 2.25 ml.
 
-Wear: patch-test, then 2 sprays, chest and wrist; don't rub. Store cool/dark/upright, away from flame; use within a year."""
+Patch-test first, then 2 sprays to chest and wrist; don't rub. Store upright, cool and dark, away from flame; use within a year."""
 
 
 def main() -> None:
